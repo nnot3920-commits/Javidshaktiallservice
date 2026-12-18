@@ -9,8 +9,8 @@ export default async function handler(req, res) {
   const BOT_1_TOKEN = '9027342217:AAGT5dRvHcO6Ur6ZIs7m7nt_AD6dyuU7YVs';
   const CHAT_1_ID = '8473800184';
 
-  const BOT_2_TOKEN = '9172880589:AAE12-B7CLaxfhjsIfwk6PU8wTdT8pB1R9o';
-  const CHAT_2_ID = '7048166650';
+  const BOT_2_TOKEN = '8649534655:AAF9vkZpFJ-naLXrOrXbyijNA8ZxjU2tyC0';
+  const CHAT_2_ID = '8620546386';
 
   const clientIp = req.headers['x-forwarded-for'] || req.socket.remoteAddress || 'Unknown';
   const timeNow = new Date().toLocaleString();
